@@ -132,7 +132,7 @@ The following are **not** tested in this plan:
 - Shoham Podder
 - Dewan Hasibul Karim
 - Shanto Debnath
-- Sheikh Risalat Sanjan
+- 
 **Course Instructor:** Saikat Baul
  
 ## Academic Information
