@@ -130,9 +130,8 @@ The following are **not** tested in this plan:
  
 - Eva Jahan
 - Shoham Podder
-- Dewan Hasibul Karim
 - Shanto Debnath
-- 
+  
 **Course Instructor:** Saikat Baul
  
 ## Academic Information
